@@ -4,8 +4,8 @@ A full-stack helpdesk where users raise support tickets and administrators manag
 
 | | Link |
 |---|---|
-| **Live app** | `<add frontend URL>` |
-| **Live API** | `<add API URL>` (health check: `/health`) |
+| **Live app** | `https://support-ticketing-system-yfgy.onrender.com` |
+| **Live API** | `https://support-ticketing-system-tau.vercel.app` (health check: `/health`) |
 | **Postman collection** | [`postman/Helpdesk-API.postman_collection.json`](postman/Helpdesk-API.postman_collection.json) |
 
 **Demo accounts** (create the admin with the seed script, see below)
